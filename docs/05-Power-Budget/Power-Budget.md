@@ -3,7 +3,7 @@ title: Power Budget
 ---
 
 ## Overview
-Write a overview of what you did and why you did a Power Budget.
+The power budget was helping me choose the correct power plug and regulator to run the system that were going to be on the board. This is also to organize which component needs which line so we don't accidently fry any of the components when powering the board. With the motor and servo motor, I want to give them the necessary power needed to run while still using the less amount of powered rails. Sense the curiosity Nano board and the FAN8100N are able to run at 5 volts rail and the minimum for the servo is also 5 volts, I made the servo motor run on 5 volts and put the motor on a 9 volt rail so it has the power needed to run if the load was high than expected. For the FAN8100N, seen I was only using on side of the component, then we can only worry about half the current needed to run the part. 
 
 > Capture your power budge as a image to display. Take time to get clean breaks and a well organized layout.
 
@@ -14,6 +14,8 @@ Write a overview of what you did and why you did a Power Budget.
 <img width="727" height="557" alt="image" src="https://github.com/user-attachments/assets/109ea139-0bfb-4c7a-a2a4-c94fd2e61c44" />
 
 ## Conclusions
+
+With what I went over in the power budget, the power plug needed to run this circuit is 9 volts and 3 amps while the regulator needed is 5 volts and 3 amps. Now there are minor components not in this part of the power budget sheet but I consider that fact by focusing on the max amps because most of the time running not all the systems are going to be running at once but in different parts.
 
 From the prepare Power Budget, .....
 
