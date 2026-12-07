@@ -6,12 +6,13 @@ tags:
 ---
 
 ## Overview
-written context
+This is the list of materials that are going to be on the board to be able to do the task at hand. Most thing did came with in a kit that was given in this class so the cost could be higher than what I had predicted. The main retailer some of the things came from are Amazon and DigiKey. 
 
 ## Bill of Materials
 
-<img width="927" height="708" alt="image" src="https://github.com/user-attachments/assets/2bf61d3f-7f5e-448d-a9db-3761526bd99a" />
+<img width="925" height="725" alt="image" src="https://github.com/user-attachments/assets/ae49fc48-605a-4f89-b651-256469f10ca3" />
 
-**Figure 2:** Example Bill of Materials as a screenshot.
 
-As you can see, the text can be difficult to read without opening the image.
+**Figure 2:** Bill of Materials
+
+
