@@ -9,7 +9,7 @@ This schematic is designed to run a DC motor at 9 voltage and able to un jam it 
 This schematic is design to support .... (highlight functionally, power, and controller).
 
 
-<img width="1416" height="791" alt="image" src="https://github.com/user-attachments/assets/535deec9-6c5e-4e7c-92ae-cd3ca69a7361" />
+<img width="1547" height="805" alt="Screenshot 2026-12-07 153526" src="https://github.com/user-attachments/assets/d6316067-5394-460d-bba6-ea0b19cff619" />
 
 
 **Figure ##:** Showing a example schematic.
