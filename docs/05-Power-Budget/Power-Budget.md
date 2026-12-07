@@ -21,4 +21,4 @@ From the prepare Power Budget, .....
 
 ## Resouces
 
-The power budget as a PDF download is available [*here*](PowerBudgetExample.pdf), and a Microsoft Excel Sheet [*here*](PowerBudgetExample.xlsx).
+The power budget as a PDF download is available [*here*](PowerBudgetExample.pdf), and a Microsoft Excel Sheet [*here*](https://github.com/ajbower5-netizen/ajbower5-netizen.github.io/raw/refs/heads/main/docs/05-Power-Budget/Power%20Budget.xlsx).
