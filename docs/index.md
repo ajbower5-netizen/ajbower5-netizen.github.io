@@ -11,24 +11,24 @@ as part of<br>
 for<br>
 <font size= "5"> Team 206 </font><br>
 
-**Submission: September, 04, 2026**
+**Submission: Desember, 07, 2026**
 </center>
 
 ## Introduction
 
-* This needs to be updated so that a reader gets an idea of the purpose of this datasheet.
+* This website will review what went into designing board 2 of the pet feeder
 
 ### Project Summary
 
-* This needs to be updated to reflect <ins>your version</ins> of the team project, so when shared not via the team's report, the reader gets an idea of the direction of the project and how your work will contribute to the overall success.
-* Add context that ties into the link to your [team report.](https://embedded-systems-design.github.io/EGR304TeamTemplate/)
+* This will review all research and decisions to make board 2 to be in a working order
+* what part was use to make it
+* possible improvement to board 2
+* For the whole pet feeder I will recommend to view the [team report.](https://asu-egr304-2026-f-206.github.io/)
 
 
 ### My Contribution
 
-* This needs to be updated to reflect a team introduction
-* Content should also help an unfamiliar reader navigate to areas of interest. Information like:
-
-To review the details listed of the material used to construct the subsection, you can review it in the ["BOM"](https://embedded-systems-design.github.io/EGR304DataSheetTemplate/03-BOM/BOM/) section of the datasheet.
-
-For all the sections
+* My part of the project is responsible to dispense the food when it is time to feed the pet
+* I also helped in the concept generation of the project
+* I am responsible for Concept 3 on the Design Ideation page
+* I also set up the resources page on the group project website
